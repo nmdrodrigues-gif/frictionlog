@@ -1,0 +1,51 @@
+name: frictionlog
+description: Academic research tool for studying platform delivery workers.
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Database
+  sqflite: ^2.3.3
+  path: ^1.9.0
+
+  # File system
+  path_provider: ^2.1.3
+
+  # Location
+  geolocator: ^12.0.0
+
+  # Permissions
+  permission_handler: ^11.3.1
+
+  # Camera / Images
+  image_picker: ^1.1.2
+
+  # Export formats
+  csv: ^6.0.0
+  excel: ^4.0.6
+
+  # Share / open files
+  share_plus: ^9.0.0
+  open_filex: ^4.4.0
+
+  # Battery
+  battery_plus: ^6.0.2
+
+  # Background foreground service (keeps GPS alive with screen off)
+  flutter_foreground_task: ^8.0.1
+
+  # Date formatting
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
